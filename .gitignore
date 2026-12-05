@@ -1,0 +1,117 @@
+# =============================================================================
+# IMPHNEN-HACKATHON-303 — Python-oriented .gitignore
+# =============================================================================
+# Sensitive evidence, raw datasets, local databases, and secrets stay local.
+# Source code, documentation, configuration templates, and .gitkeep files are
+# intentionally NOT ignored.
+# =============================================================================
+
+# --- Secrets and credentials -------------------------------------------------
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+/secrets/
+/credentials/
+/credentials.json
+/credentials.yaml
+/credentials.yml
+config/*.local.yaml
+config/local.*.yaml
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+.venv/
+venv/
+env/
+ENV/
+site/
+
+# --- Tooling caches and coverage --------------------------------------------
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.pytype/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+# --- IDE and operating system files -----------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs and temporary files -----------------------------------------------
+logs/
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# --- Local databases ---------------------------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+database/*.db
+database/*.sqlite*
+
+# --- Raw datasets ------------------------------------------------------------
+# Existing local datasets at the repository root (also add future ones here).
+/domains.csv
+/domain_indicators.csv
+/syndicates.csv
+/data/input/*
+!/data/input/.gitkeep
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+/data/validated/*
+!/data/validated/.gitkeep
+/data/reference/*
+!/data/reference/.gitkeep
+
+# --- Private evidence and case artifacts ------------------------------------
+# Keep evidence, screenshots, captures, dossiers, and submissions local.
+/workspace/cases/*
+!/workspace/cases/.gitkeep
+/workspace/evidence/*
+!/workspace/evidence/.gitkeep
+/workspace/dossiers/*
+!/workspace/dossiers/.gitkeep
+/workspace/submissions/*
+!/workspace/submissions/.gitkeep
+/screenshots/
+*.har
+*.pcap
+*.pcapng
+
+# --- Generated reports and outputs ------------------------------------------
+/reports/
+/output/
+/generated/

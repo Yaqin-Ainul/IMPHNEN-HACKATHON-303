@@ -1,0 +1,42 @@
+# =============================================================================
+# IMPHNEN-HACKATHON-303 — local application settings
+# =============================================================================
+# Secrets belong in ".env" (see .env.example), never in this file.
+# Environment variables override the matching values below.
+# Relative paths are resolved from the repository root.
+# =============================================================================
+
+project:
+  name: IMPHNEN-HACKATHON-303
+  environment: development
+
+paths:
+  data_dir: data
+  workspace_dir: workspace
+  database_dir: database
+
+logging:
+  level: INFO
+  format: "%(asctime)s | %(levelname)-8s | %(name)s | %(message)s"
+  # Optional log file, relative to the repository root. Empty means console only.
+  file: ""
+
+netra:
+  # Placeholders only. The official endpoint and model MUST be verified against
+  # the organizer documentation before enabling AI-assisted analysis.
+  base_url: ""
+  model: ""
+  timeout_seconds: 60
+  max_retries: 2
+
+database:
+  # Placeholder local default. The database module is not implemented yet.
+  url: "sqlite:///database/cases.db"
+
+research:
+  # Responsible-collection guardrails for future modules. These values do not
+  # make any request on their own.
+  request_timeout_seconds: 20
+  request_delay_seconds: 2.0
+  max_concurrency: 2
+  user_agent: "IMPHNEN-HACKATHON-303-research/0.1 (+replace-with-contact)"

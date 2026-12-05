@@ -1,0 +1,42 @@
+# =============================================================================
+# IMPHNEN-HACKATHON-303 — illustrative classification categories
+# =============================================================================
+# STATUS: ILLUSTRATIVE PLACEHOLDER.
+#
+# These labels describe an intended analysis vocabulary. They do not define
+# official competition categories or submission rules. Verify any
+# competition-specific taxonomy against the official organizer handbook.
+#
+# AI-assisted classification is advisory only and must never determine final
+# submission validity.
+# =============================================================================
+
+version: 0.1
+status: illustrative_placeholder
+
+labels:
+  - id: gambling_related
+    description: Reviewed content presents strong, corroborated gambling-related signals.
+  - id: possibly_gambling_related
+    description: Signals exist but are insufficient for a confident determination.
+  - id: not_gambling_related
+    description: Reviewed content shows no meaningful gambling-related signals.
+  - id: inconclusive
+    description: Content is unavailable, ambiguous, or could not be reviewed safely.
+
+evidence_strength:
+  levels:
+    - id: single_indicator
+      description: One observed indicator; a lead only, not a conclusion.
+    - id: corroborated
+      description: Multiple independent indicators support the same interpretation.
+    - id: human_reviewed
+      description: A reviewer examined the evidence and recorded a rationale.
+
+decision_policy:
+  ai_is_advisory_only: true
+  human_review_required: true
+  final_submission_requires:
+    - human_reviewed_evidence
+    - recorded_rationale
+    - verified_competition_requirements

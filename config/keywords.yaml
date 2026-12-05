@@ -1,0 +1,44 @@
+# =============================================================================
+# IMPHNEN-HACKATHON-303 — illustrative keyword samples
+# =============================================================================
+# STATUS: ILLUSTRATIVE PLACEHOLDER — NOT a definitive list of gambling indicators.
+#
+# A keyword match alone NEVER proves that a website is gambling-related. Terms
+# are context-dependent, can appear in news, education, blocking pages, or
+# unrelated commerce, and require human review and corroborating evidence.
+#
+# This file is intended to seed future, versioned classification rules only.
+# =============================================================================
+
+version: 0.1
+status: illustrative_placeholder
+disclaimer: >-
+  Keyword presence is a weak signal, not evidence of wrongdoing. Future
+  classification must combine context, corroboration, and human review.
+
+match_policy:
+  case_sensitive: false
+  whole_word: true
+  minimum_context_review: required
+
+keywords:
+  - id: id-togel
+    term: togel
+    language: id
+    note: Illustrative Indonesian-language token; context and review required.
+  - id: id-judi
+    term: judi
+    language: id
+    note: Illustrative term; may appear in news, policy, or educational content.
+  - id: en-casino
+    term: casino
+    language: en
+    note: Generic term used by licensed, news, and unrelated sites alike.
+  - id: en-slot
+    term: slot
+    language: en
+    note: Highly ambiguous; also used by software and hardware content.
+  - id: id-rtp
+    term: rtp
+    language: id
+    note: Ambiguous acronym; never sufficient on its own.

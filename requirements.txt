@@ -1,0 +1,7 @@
+# Runtime dependencies for the IMPHNEN-HACKATHON-303 foundation.
+# Development tools are declared in pyproject.toml under [project.optional-dependencies].
+#
+# Only add packages here when the module that uses them is actually implemented.
+
+PyYAML>=6.0
+python-dotenv>=1.0
